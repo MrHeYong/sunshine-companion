@@ -3,7 +3,7 @@ import React, { createContext, useContext, useState, ReactNode } from 'react';
 
 type Locale = 'zh' | 'en';
 
-const translations = {
+export const translations = {
   zh: {
     'nav.home': '首页',
     'nav.products': '产品',
